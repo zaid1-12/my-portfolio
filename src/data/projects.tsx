@@ -4,6 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { ReactNode } from "react";
 import { FaCss3, FaHtml5, FaJs } from "react-icons/fa6";
+import { publicAsset } from "@/lib/public-asset";
 
 const ProjectsLinks = ({ live }: { live?: string }) => {
   if (!live) return null;
@@ -70,7 +71,7 @@ const projects: Project[] = [
     id: "portfolio",
     category: "Basic Practice Project",
     title: "Personal Portfolio Website",
-    src: "/assets/projects-screenshots/su-tedarik/su1.png",
+    src: publicAsset("/assets/projects-screenshots/su-tedarik/su1.png"),
     screenshots: ["su1.png", "su2.png", "su3.png"],
     skills: {
       frontend: [PROJECT_SKILLS.html, PROJECT_SKILLS.css, PROJECT_SKILLS.javascript],
@@ -100,7 +101,7 @@ const projects: Project[] = [
     id: "student-management",
     category: "University Project",
     title: "Student Management System",
-    src: "/assets/projects-screenshots/lohusa-platform/lohusa1.png",
+    src: publicAsset("/assets/projects-screenshots/lohusa-platform/lohusa1.png"),
     screenshots: ["lohusa1.png", "lohusa2.png", "lohusa3.png"],
     skills: {
       frontend: [PROJECT_SKILLS.html, PROJECT_SKILLS.css, PROJECT_SKILLS.javascript],
@@ -129,7 +130,7 @@ const projects: Project[] = [
     id: "calculator",
     category: "Beginner JavaScript Project",
     title: "Calculator App",
-    src: "/assets/projects-screenshots/mern-chat/mern1.png",
+    src: publicAsset("/assets/projects-screenshots/mern-chat/mern1.png"),
     screenshots: ["mern1.png", "mern2.png", "mern3.png"],
     skills: {
       frontend: [PROJECT_SKILLS.html, PROJECT_SKILLS.css, PROJECT_SKILLS.javascript],
@@ -158,7 +159,7 @@ const projects: Project[] = [
     id: "todo",
     category: "Beginner JavaScript Project",
     title: "To-Do List",
-    src: "/assets/projects-screenshots/webrtc-pro/webrtc1.png",
+    src: publicAsset("/assets/projects-screenshots/webrtc-pro/webrtc1.png"),
     screenshots: ["webrtc1.png", "webrtc2.png"],
     skills: {
       frontend: [PROJECT_SKILLS.html, PROJECT_SKILLS.css, PROJECT_SKILLS.javascript],

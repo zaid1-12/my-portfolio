@@ -120,3 +120,11 @@ Have a highly demanding web application to build, or looking to augment your dev
 <div align="center">
   <i>Developed and engineered with ♥ by Ferhat Ölmez.</i>
 </div>
+
+## GitHub Pages (Static Frontend)
+
+The GitHub Actions workflow in `.github/workflows/deploy.yml` builds the frontend as a static Next.js export and deploys the `out` directory. Push to the `main` branch or run the workflow manually from the Actions tab.
+
+In the repository settings, open **Pages** and set **Build and deployment** to **GitHub Actions**. The workflow automatically configures the repository subpath for project Pages sites.
+
+GitHub Pages does not run Next.js API routes or the Socket.IO server. Contact submissions and realtime features therefore need a separately hosted backend.

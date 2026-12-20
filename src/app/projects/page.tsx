@@ -2,6 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
+import { publicAsset } from "@/lib/public-asset";
 // @ts-ignore
 import { Splide, SplideSlide } from "@splidejs/react-splide";
 import "@splidejs/react-splide/css/core";
@@ -14,9 +15,9 @@ const PROJECTS = [
     description: "A basic responsive portfolio created with HTML, CSS and JavaScript. It includes a home section, about page and project cards.",
     link: "#",
     images: [
-      "/assets/projects-screenshots/su-tedarik/su1.png",
-      "/assets/projects-screenshots/su-tedarik/su2.png",
-      "/assets/projects-screenshots/su-tedarik/su3.png",
+      publicAsset("/assets/projects-screenshots/su-tedarik/su1.png"),
+      publicAsset("/assets/projects-screenshots/su-tedarik/su2.png"),
+      publicAsset("/assets/projects-screenshots/su-tedarik/su3.png"),
     ],
   },
   {
@@ -25,9 +26,9 @@ const PROJECTS = [
     description: "A simple university practice project for viewing, adding and organizing student records. Basic HTML, CSS and JavaScript used.",
     link: "#",
     images: [
-      "/assets/projects-screenshots/mern-chat/mern1.png",
-      "/assets/projects-screenshots/mern-chat/mern2.png",
-      "/assets/projects-screenshots/mern-chat/mern3.png",
+      publicAsset("/assets/projects-screenshots/mern-chat/mern1.png"),
+      publicAsset("/assets/projects-screenshots/mern-chat/mern2.png"),
+      publicAsset("/assets/projects-screenshots/mern-chat/mern3.png"),
     ],
   },
   {
@@ -36,9 +37,9 @@ const PROJECTS = [
     description: "A basic calculator that performs addition, subtraction, multiplication and division using JavaScript.",
     link: "#",
     images: [
-      "/assets/projects-screenshots/lohusa-platform/lohusa1.png",
-      "/assets/projects-screenshots/lohusa-platform/lohusa2.png",
-      "/assets/projects-screenshots/lohusa-platform/lohusa3.png",
+      publicAsset("/assets/projects-screenshots/lohusa-platform/lohusa1.png"),
+      publicAsset("/assets/projects-screenshots/lohusa-platform/lohusa2.png"),
+      publicAsset("/assets/projects-screenshots/lohusa-platform/lohusa3.png"),
     ],
   },
   {
@@ -47,8 +48,8 @@ const PROJECTS = [
     description: "A beginner-friendly task manager with add, complete and delete actions, built with HTML, CSS and JavaScript.",
     link: "#",
     images: [
-      "/assets/projects-screenshots/webrtc-pro/webrtc1.png",
-      "/assets/projects-screenshots/webrtc-pro/webrtc2.png",
+      publicAsset("/assets/projects-screenshots/webrtc-pro/webrtc1.png"),
+      publicAsset("/assets/projects-screenshots/webrtc-pro/webrtc2.png"),
     ],
   },
 ];

@@ -12,6 +12,7 @@ import { useTheme } from "next-themes";
 import { useRouter } from "next/navigation";
 import { Section, getKeyboardState } from "./animated-background-config";
 import { useSounds } from "./realtime/hooks/use-sounds";
+import { publicAsset } from "@/lib/public-asset";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -443,7 +444,7 @@ const AnimatedBackground = () => {
           setSplineApp(app);
           bypassLoading();
         }}
-        scene="/assets/skills-keyboard.spline"
+        scene={publicAsset("/assets/skills-keyboard.spline")}
       />
     </Suspense>
   );
